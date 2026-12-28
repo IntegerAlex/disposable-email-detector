@@ -23,6 +23,7 @@ import disposableEmailDetector from '../index';
   assert.strictEqual(await disposableEmailDetector('user@mailinator.com'), true);
   assert.strictEqual(await disposableEmailDetector('user@MAILINATOR.COM'), true);
   assert.strictEqual(await disposableEmailDetector('user1@gmail.com'), false);
+  assert.strictEqual(await disposableEmailDetector('user202@xmail.com'), false);
   assert.strictEqual(await disposableEmailDetector('invalid-email'), false);
   assert.strictEqual(await disposableEmailDetector('@'), false);
   assert.strictEqual(await disposableEmailDetector('user@@example.com'), false);
